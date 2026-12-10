@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Bubnity for Mac</title>
+    <link>https://bubnity.com</link>
+    <description>Versions of Bubnity for Mac.</description>
+    <language>en</language>
+    <item>
+      <title>1.0-dev.20261210211001</title>
+      <pubDate>Thu, 10 Dec 2026 21:29:22 GMT</pubDate>
+      <sparkle:version>1.20261210.211001</sparkle:version>
+      <sparkle:shortVersionString>1.0-dev.20261210211001</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/anna-podrez/bubnity-releases/releases/download/mac-v1.0-dev.20261210211001/Bubnity-1.0-dev.20261210211001.zip" sparkle:edSignature="zJjsmaVs7OsyXJ9J2IYSjGY48f2FORUe5eWHp3vkyURaSRa4jUM7+vh4i+NJCBuTh1nJiC/XWjkk0KXbPCcvBg==" length="34081239" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
