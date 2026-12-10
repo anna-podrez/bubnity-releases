@@ -6,6 +6,14 @@
     <description>Versions of Bubnity for Mac.</description>
     <language>en</language>
     <item>
+      <title>1.0-dev.20261210232127</title>
+      <pubDate>Thu, 10 Dec 2026 23:50:42 GMT</pubDate>
+      <sparkle:version>1.20261210.232127</sparkle:version>
+      <sparkle:shortVersionString>1.0-dev.20261210232127</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/anna-podrez/bubnity-releases/releases/download/mac-v1.0-dev.20261210232127/Bubnity-1.0-dev.20261210232127.zip" sparkle:edSignature="noheH1JkFozI8WpVlLhq1AC8cJcaI+6h4ojjN1Crm2MYBbWD681HlRnLHTeqjKiCCFRS3BaWUuLnPMRrPQEmBQ==" length="34122253" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0-dev.20261210221150</title>
       <pubDate>Thu, 10 Dec 2026 23:18:47 GMT</pubDate>
       <sparkle:version>1.20261210.221150</sparkle:version>
