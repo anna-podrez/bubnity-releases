@@ -6,6 +6,15 @@
     <description>Versions of Bubnity for Mac.</description>
     <language>en</language>
     <item>
+      <title>1.0.2</title>
+      <pubDate>Mon, 21 Dec 2026 20:54:24 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Tap the dictation key for hands-free dictation, or hold it and let go when you finish.</li><li>Drag the recording plaque anywhere on the screen: Bubnity remembers the spot.</li><li>Short, clear error messages on the plaque; the compact plaque keeps its size.</li><li>A dot on the menu bar or tray icon shows a ready update or something that needs your attention.</li><li>Dictated lists come out as lists, and short dictations stay one paragraph.</li><li>Mac: a clearer way to give Bubnity access in System Settings.</li></ul>]]></description>
+      <enclosure url="https://github.com/anna-podrez/bubnity-releases/releases/download/mac-v1.0.2/Bubnity-1.0.2.zip" sparkle:edSignature="HrG28VBVIjq6FAvBC2+rdUz09h91fRAB021Prz2VBjA40iLdU8sNl4zzza8wuO9UXu6Cotmb5WbvdnohyynICw==" length="34995227" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.1</title>
       <pubDate>Wed, 16 Dec 2026 20:46:14 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
