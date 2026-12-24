@@ -6,6 +6,15 @@
     <description>Versions of Bubnity for Mac.</description>
     <language>en</language>
     <item>
+      <title>1.0.3</title>
+      <pubDate>Thu, 24 Dec 2026 12:43:37 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Быстрее запускаются диктовка и плашка записи, в том числе с паузой фоновой музыки.</li><li>Обновлена первая настройка — понятнее разрешения, выбор микрофона и проверка горячей клавиши.</li><li>Расширен выбор горячих клавиш для диктовки и перевода, переводы доступны из меню приложения.</li><li>Улучшена устойчивость записи при подключении и смене микрофона.</li><li>Добавлена диагностика задержек и зависаний при включённой отправке диагностических данных.</li><li>Обновлён маскот и оформление плашки первой настройки.</li></ul>]]></description>
+      <enclosure url="https://github.com/anna-podrez/bubnity-releases/releases/download/mac-v1.0.3/Bubnity-1.0.3.zip" sparkle:edSignature="8u0df4Veqmg9ABBYcf5Gyi9T/2ZDJVDnoYJiEG1b7yMLk2p+4Oaix7KGDrOycshjwp762qIifJeACN1hAQyjAg==" length="34866642" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.2</title>
       <pubDate>Mon, 21 Dec 2026 20:54:24 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
