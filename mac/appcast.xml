@@ -6,6 +6,15 @@
     <description>Versions of Bubnity for Mac.</description>
     <language>en</language>
     <item>
+      <title>1.1.0</title>
+      <pubDate>Tue, 29 Dec 2026 17:04:35 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Вход больше не нужен: 14 дней пробного периода начинаются с первого запуска.</li><li>Лицензию можно купить прямо из приложения, на этом компьютере она включается сама.</li><li>На другом компьютере лицензия включается через «Восстановить покупку»: почта и код из письма.</li><li>Устойчивее запись с Bluetooth-наушниками, системный микрофон можно закрепить.</li><li>Понятнее сообщение, когда речь не удалось расслышать.</li></ul>]]></description>
+      <enclosure url="https://github.com/anna-podrez/bubnity-releases/releases/download/mac-v1.1.0/Bubnity-1.1.0.zip" sparkle:edSignature="cukkHdb2MT4jK/9SQLEdrRd0H1mUHJl4e15duYWcOJH3HQXrsaBN7vTg0Avlf6sAUluR1Y0CNwYO7YoOH6CtBQ==" length="35163709" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.3</title>
       <pubDate>Thu, 24 Dec 2026 12:43:37 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
