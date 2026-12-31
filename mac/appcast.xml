@@ -6,6 +6,15 @@
     <description>Versions of Bubnity for Mac.</description>
     <language>en</language>
     <item>
+      <title>1.1.1</title>
+      <pubDate>Thu, 31 Dec 2026 18:20:24 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>On macOS 27.3 and later, Bubnity Input inserts dictated text directly at the cursor.</li><li>Setup lets you continue as soon as macOS enables Bubnity Input.</li><li>The first press of your dictation shortcut starts recording while the shortcut hint is visible.</li><li>Microphone settings are now translated in all supported languages.</li></ul>]]></description>
+      <enclosure url="https://github.com/anna-podrez/bubnity-releases/releases/download/mac-v1.1.1/Bubnity-1.1.1.zip" sparkle:edSignature="NH0dQpyNEv3xjMYnsk2O0uV3HJ6na9QqBMmODxvo3KoTxnccJ6R02ULCrvtR9h7SiWWcNnwRpn3uM67V2j+bAQ==" length="35895335" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.1.0</title>
       <pubDate>Tue, 29 Dec 2026 17:04:35 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
